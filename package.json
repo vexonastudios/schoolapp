@@ -1,6 +1,7 @@
 {
   "name": "jennings-learning",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "A homeschool learning hub with Math, Spelling, Grammar, learner profiles, rewards, and ElevenLabs voice support.",
   "scripts": {

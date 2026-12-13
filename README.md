@@ -71,3 +71,9 @@ That means:
 - Parent login and protected settings
 - Cloud sync across devices
 - A real hosted database for multi-device progress
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Commercial use, modification, redistribution, and bundling with other tools are permitted, provided the copyright and license notices are retained with copies or substantial portions of the software.
+
+Third-party components and content remain subject to their respective licenses.
